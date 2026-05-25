@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Website as a Salesperson | Dev Juneja</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        .article-container { max-width: 700px; margin: 0 auto; padding: 120px 2rem 60px; }
+        .article-header { margin-bottom: 3rem; }
+        .article-title { font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 1.5rem; line-height: 1.1; letter-spacing: -1px; }
+        .article-excerpt { font-size: 1.25rem; color: var(--text-secondary); font-style: italic; line-height: 1.6; border-left: 4px solid var(--accent); padding-left: 1.5rem; }
+        .article-body { font-size: 1.1rem; line-height: 1.8; color: var(--text-primary); }
+        .article-body h2 { font-size: 1.8rem; margin-top: 3rem; margin-bottom: 1rem; color: var(--text-primary); }
+        .article-body p { margin-bottom: 1.5rem; color: var(--text-secondary); }
+        .article-body ul { list-style: none; padding-left: 0; margin-bottom: 2rem; }
+        .article-body li { position: relative; padding-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary); }
+        .article-body li::before { content: '▹'; position: absolute; left: 0; color: var(--accent); font-weight: bold; }
+        .article-body li strong { color: var(--text-primary); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">DevVerse</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="ri-arrow-left-line"></i> Back to Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="article-container fade-in-up">
+        <header class="article-header">
+            <h1 class="article-title">Case Study: The Autonomous Sales Agent</h1>
+            <p class="article-excerpt">
+                A 24/7 AI-powered widget that engages visitors, handles objections, and automatically captures qualified leads into a secure dashboard.
+            </p>
+        </header>
+
+        <article class="article-body">
+            <h2>The Problem: Missed Opportunities</h2>
+            <p>For most service businesses, the website is a static brochure. A visitor might browse your services at 2 AM, but if they have a specific question and you aren't awake to answer it, they leave. Relying entirely on "Contact Us" forms creates massive friction, resulting in lost leads and missed revenue.</p>
+
+            <h2>The Solution: An AI Closer</h2>
+            <p>I engineered a full-stack, real-time <strong>Autonomous Sales Agent</strong> that embeds directly onto any website. Powered by Google Gemini and a WebSocket backend, the agent actively engages visitors the moment they land on the page.</p>
+            
+            <p>Instead of just answering FAQs, the agent is given a strict "System Prompt" to act as a highly professional B2B sales closer. It is programmed to gracefully handle product objections, highlight value propositions, and naturally guide the conversation toward capturing the user's Name, Email, and Business Size.</p>
+
+            <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color, #333);">
+                <video width="100%" autoplay loop muted playsinline style="display: block;">
+                    <source src="chatbot-demo.mov" type="video/quicktime">
+                    <source src="chatbot-demo.mov" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <h2>How It Works Under The Hood</h2>
+            <ul>
+                <li><strong>Tech Stack:</strong> React (Vite), Tailwind CSS v4, Node.js, Express, Socket.io, PostgreSQL, and Prisma ORM.</li>
+                <li><strong>Real-Time WebSockets:</strong> Ensures instant, bidirectional communication with zero latency, providing a natural chatting experience complete with typing indicators.</li>
+                <li><strong>AI Function Calling:</strong> The true magic lies in the AI's ability to trigger backend functions. Once the agent determines it has gathered the required lead info, it autonomously triggers a "save_lead" tool, formatting the data and instantly injecting it into the PostgreSQL database.</li>
+            </ul>
+
+            <h2>The Results</h2>
+            <p>The system includes a secure, beautiful Dashboard where business owners can instantly view all "Qualified Leads" along with their entire chat transcripts. This guarantees that when you finally hop on a sales call, you already know exactly what the prospect wants.</p>
+            <p>By automating the top of the funnel, businesses can increase their conversion rates without hiring additional sales staff or manning an inbox 24/7.</p>
+        </article>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

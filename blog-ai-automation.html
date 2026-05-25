@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How AI Automation Can Save Your Small Business 20 Hours a Week | Dev Juneja</title>
+    <!-- RemixIcon for Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet (Reusing your existing styles) -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        /* Minimalist Article Styles */
+        .article-container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 120px 2rem 60px;
+        }
+
+        .article-header {
+            margin-bottom: 3rem;
+        }
+
+        .article-title {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            letter-spacing: -1px;
+        }
+
+        .article-excerpt {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            font-style: italic;
+            line-height: 1.6;
+            border-left: 4px solid var(--accent);
+            padding-left: 1.5rem;
+        }
+
+        .article-body {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-primary);
+        }
+
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin-top: 3rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .article-body p {
+            margin-bottom: 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        .article-body ul {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 2rem;
+        }
+
+        .article-body li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+        }
+
+        .article-body li::before {
+            content: '▹';
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .article-body li strong {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Simple Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">DevVerse</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="ri-arrow-left-line"></i> Back to Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Article Content -->
+    <main class="article-container fade-in-up">
+        <header class="article-header">
+            <h1 class="article-title">Case Study: Company Brain (RAG Document AI)</h1>
+            <p class="article-excerpt">
+                A secure, full-stack intelligence system that allows businesses to "chat" instantly with their internal PDFs and company documents using advanced vector search.
+            </p>
+        </header>
+
+        <article class="article-body">
+            <h2>The Problem: Buried Knowledge</h2>
+            <p>Every growing company accumulates a massive graveyard of unread documentation—training manuals, technical specs, policy PDFs, and SOPs. When employees or clients need a specific answer, they waste hours manually searching through files, or they disrupt their colleagues to ask repetitive questions.</p>
+
+            <h2>The Solution: The Company Brain</h2>
+            <p>I architected the <strong>Company Brain</strong>, a highly scalable Retrieval-Augmented Generation (RAG) system that transforms static documents into a conversational AI assistant. Users simply upload a PDF, and they can instantly query the entire document using natural language.</p>
+
+            <div style="margin: 2rem 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--border-color, #333);">
+                <video width="100%" autoplay loop muted playsinline style="display: block;">
+                    <source src="companybrain-demo.mov" type="video/quicktime">
+                    <source src="companybrain-demo.mov" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <h2>How It Works Under The Hood</h2>
+            <ul>
+                <li><strong>Dual-Backend Microservices:</strong> Engineered a Python (FastAPI) microservice for heavy AI computation and PDF processing, alongside a robust Java (Spring Boot) backend for secure REST API endpoints and user management.</li>
+                <li><strong>Vector Database (Pinecone):</strong> When a PDF is uploaded, it is chunked and converted into numerical embeddings using the Google Gemini embedding model. These are stored in a Pinecone Vector Database for lightning-fast semantic retrieval.</li>
+                <li><strong>Conversational LLM (Gemini):</strong> When a user asks a question, the system retrieves the most relevant document chunks from Pinecone, injects them into the context window, and uses the Gemini LLM to generate an accurate, hallucination-free answer based <em>strictly</em> on the company's data.</li>
+                <li><strong>React Frontend:</strong> A sleek, responsive dashboard built with React where users can easily drag-and-drop files and chat with the AI.</li>
+            </ul>
+
+            <h2>The Results</h2>
+            <p>By implementing a RAG-based AI architecture, businesses can reduce internal search times from 20 minutes to under 2 seconds. The Company Brain acts as an omniscient, instant onboarding assistant and knowledge base, allowing teams to scale operations effortlessly without constantly hiring more administrative staff.</p>
+        </article>
+    </main>
+
+    <!-- Use existing scroll observer logic -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

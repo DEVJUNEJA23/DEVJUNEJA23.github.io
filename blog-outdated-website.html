@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hidden Costs of an Outdated Website | Dev Juneja</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        .article-container { max-width: 700px; margin: 0 auto; padding: 120px 2rem 60px; }
+        .article-header { margin-bottom: 3rem; }
+        .article-title { font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 1.5rem; line-height: 1.1; letter-spacing: -1px; }
+        .article-excerpt { font-size: 1.25rem; color: var(--text-secondary); font-style: italic; line-height: 1.6; border-left: 4px solid var(--accent); padding-left: 1.5rem; }
+        .article-body { font-size: 1.1rem; line-height: 1.8; color: var(--text-primary); }
+        .article-body h2 { font-size: 1.8rem; margin-top: 3rem; margin-bottom: 1rem; color: var(--text-primary); }
+        .article-body p { margin-bottom: 1.5rem; color: var(--text-secondary); }
+        .article-body ul { list-style: none; padding-left: 0; margin-bottom: 2rem; }
+        .article-body li { position: relative; padding-left: 1.5rem; margin-bottom: 1rem; color: var(--text-secondary); }
+        .article-body li::before { content: '▹'; position: absolute; left: 0; color: var(--accent); font-weight: bold; }
+        .article-body li strong { color: var(--text-primary); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">DevVerse</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="ri-arrow-left-line"></i> Back to Home</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="article-container fade-in-up">
+        <header class="article-header">
+            <h1 class="article-title">The Hidden Costs of an Outdated Website</h1>
+            <p class="article-excerpt">
+                How poor performance and legacy code could be costing you conversions, and how to fix it fast.
+            </p>
+        </header>
+
+        <article class="article-body">
+            <h2>The 3-Second Rule</h2>
+            <p>If your website takes longer than 3 seconds to load, over 50% of your visitors will leave before they ever see what you do. An outdated website isn't just an aesthetic issue; it's a massive leak in your sales funnel.</p>
+
+            <h2>SEO and Mobile Responsiveness</h2>
+            <p>Google heavily penalizes websites that are not mobile-friendly or fast. If your site was built years ago on a legacy platform, you are likely ranking much lower in search results than you deserve, handing free organic traffic over to your competitors.</p>
+
+            <h2>The Security Risk</h2>
+            <ul>
+                <li><strong>Vulnerabilities:</strong> Old plugins and outdated frameworks are the leading cause of business website hacks.</li>
+                <li><strong>Client Trust:</strong> An unsecured or broken website instantly damages the credibility of your business in the eyes of a prospect.</li>
+            </ul>
+
+            <h2>The Modern Solution</h2>
+            <p>Upgrading to a modern tech stack (like React or Next.js) ensures lightning-fast load times, flawless mobile experiences, and iron-clad security. By modernizing your digital presence, you plug the leaks in your funnel and ensure every click has the highest chance of converting.</p>
+        </article>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

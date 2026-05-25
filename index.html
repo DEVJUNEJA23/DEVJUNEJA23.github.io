@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description" content="A modern, highly optimized portfolio showcasing projects, blogs, work experience, and offering meeting scheduling.">
+    
+    <!-- Open Graph / SEO -->
+    <meta property="og:title" content="Portfolio | Creative Developer">
+    <meta property="og:description" content="A modern, highly optimized portfolio showcasing projects, blogs, work experience, and offering meeting scheduling.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">DevVerse</a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#blogs" class="nav-link">Blogs</a>
+                <a href="#schedule" class="nav-link btn-outline">Let's Talk</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+                    <i class="ri-moon-line dark-icon"></i>
+                    <i class="ri-sun-line light-icon"></i>
+                </button>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i class="ri-menu-line"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+            <button class="close-menu-btn" aria-label="Close Menu">
+                <i class="ri-close-line"></i>
+            </button>
+            <nav class="mobile-nav-links">
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#blogs" class="mobile-nav-link">Blogs</a>
+                <a href="#schedule" class="mobile-nav-link">Schedule</a>
+            </nav>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <h1 class="hero-title" style="font-size: clamp(2.5rem, 6vw, 4rem);">Hi, I'm Dev Juneja.</h1>
+                    <h2 class="hero-title gradient-text" style="font-size: clamp(2rem, 5vw, 3rem);">I build Intelligent Web Systems.</h2>
+                    <div class="hero-status fade-in-up" style="display: flex; gap: 1.5rem; align-items: center; margin-top: 1.5rem; flex-wrap: wrap;">
+                        <p class="hero-description" style="margin: 0; display: flex; align-items: center; gap: 0.5rem; font-size: 1.1rem; max-width: none;">
+                            <i class="ri-code-s-slash-line"></i> Software Engineer
+                        </p>
+                        <p class="hero-description" style="margin: 0; display: flex; align-items: center; gap: 0.5rem; font-size: 1.1rem; max-width: none;">
+                            <i class="ri-map-pin-line"></i> Bangalore, India
+                        </p>
+                        <div class="status-pill" style="display: flex; align-items: center; gap: 0.5rem; padding: 0.4rem 0.8rem; background-color: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 20px; font-size: 0.9rem; color: var(--text-primary); font-family: var(--font-sans); font-weight: 500;">
+                            <span style="width: 8px; height: 8px; background-color: #22c55e; border-radius: 50%; display: inline-block; box-shadow: 0 0 8px #22c55e;"></span>
+                            Open for Projects
+                        </div>
+                    </div>
+                    <p class="hero-description" style="margin-top: 1.5rem;">
+                        I specialize in building exceptional digital experiences, from scalable web platforms to custom AI integrations. I bridge the gap between robust software engineering and intelligent automation to help businesses scale their impact.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#schedule" class="btn btn-secondary">Schedule a Call</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title fade-in-up">About Me</h2>
+                <div class="about-grid fade-in-up">
+                    <div class="about-text">
+                        <p>Hello! I enjoy architecting systems that solve real-world problems. My journey started with a curiosity for how the internet works, which evolved into a career building high-impact digital products.</p>
+                        <p>Fast-forward to today, and I've had the privilege of engineering solutions across diverse environments—from fast-paced start-ups and creative agencies to enterprise infrastructures. My experience has taught me that the best solutions aren't just about code, but about reliability, speed, and creating a seamless experience for the end-user.</p>
+                        <p>My main focus these days is at the intersection of Modern Web Engineering and Applied AI. I specialize in creating intelligent, user-friendly systems that automate manual tasks and help businesses operate more efficiently.</p>
+                        <h3 style="margin-top: 2rem; margin-bottom: 1rem; font-size: 1.2rem; color: var(--text-primary);">Core Competencies:</h3>
+                        <ul class="skills-list" style="grid-template-columns: 1fr; gap: 1.25rem;">
+                            <li><strong style="color: var(--text-primary);">Full-Stack Development:</strong> Building robust, end-to-end applications that grow with your needs.</li>
+                            <li><strong style="color: var(--text-primary);">AI Integration:</strong> Adding intelligent automation and AI tools to simplify complex workflows.</li>
+                            <li><strong style="color: var(--text-primary);">System Architecture:</strong> Designing fast, reliable infrastructure that stays online 24/7.</li>
+                            <li><strong style="color: var(--text-primary);">Product Optimization:</strong> Ensuring smooth, high-performance digital experiences for every user.</li>
+                        </ul>
+                    </div>
+                    <div class="about-image-wrapper">
+                        <div class="about-image">
+                            <!-- Profile Avatar -->
+                            <img src="dev-avatar.png" alt="Dev Profile Avatar" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <div class="projects-header fade-in-up" style="margin-bottom: 3rem;">
+                    <p style="color: var(--accent); font-weight: 600; font-family: var(--font-sans); margin-bottom: 0.5rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Trusted by clients &bull; Personal &amp; Freelance Works</p>
+                    <h2 class="section-title" style="margin-bottom: 1rem;">Some of my cool projects</h2>
+                    <p style="color: var(--text-secondary); max-width: 700px; font-size: 1.1rem; line-height: 1.6;">
+                        I've worked on a variety of projects, from simple websites to mobile apps to complex AI apps. Here are a few of my favorites. You can find more on my projects page.
+                    </p>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card fade-in-up">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Autonomous Sales Agent" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+                                <h3 class="project-title" style="margin: 0;">Autonomous AI Sales Agent</h3>
+                                <span style="font-size: 0.8rem; color: #22c55e; font-family: var(--font-sans); font-weight: 600;">Latest</span>
+                            </div>
+                            <p class="project-desc">A full-stack autonomous sales closer that handles product objections and captures qualified B2B leads 24/7. Built with Gemini AI, React, Node.js, and PostgreSQL for robust data management.</p>
+                            <ul class="project-tech">
+                                <li>React</li><li>Node.js</li><li>Gemini AI</li><li>PostgreSQL</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/DEVJUNEJA23/autonomous-sales-agent" target="_blank" aria-label="GitHub Link"><i class="ri-github-line"></i></a>
+                                <a href="blog-website-salesperson.html" aria-label="Read Case Study"><i class="ri-article-line"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card fade-in-up" style="transition-delay: 0.1s">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Company Brain RAG" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+                                <h3 class="project-title" style="margin: 0;">Company Brain RAG System</h3>
+                                <span style="font-size: 0.8rem; color: #22c55e; font-family: var(--font-sans); font-weight: 600;">Latest</span>
+                            </div>
+                            <p class="project-desc">A highly scalable Retrieval-Augmented Generation (RAG) system that transforms static documents into a conversational AI assistant. Built with Pinecone Vector DB, FastAPI, and Java Spring Boot.</p>
+                            <ul class="project-tech">
+                                <li>Python</li><li>Java</li><li>Pinecone DB</li><li>FastAPI</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/DEVJUNEJA23/company-brain-rag" target="_blank" aria-label="GitHub Link"><i class="ri-github-line"></i></a>
+                                <a href="blog-ai-automation.html" aria-label="Read Case Study"><i class="ri-article-line"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Project 3 -->
+                     <div class="project-card fade-in-up" style="transition-delay: 0.2s">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Data Analytics" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+                                <h3 class="project-title" style="margin: 0;">Data Analytics Dashboard</h3>
+                                <span style="font-size: 0.8rem; color: var(--text-secondary); font-family: var(--font-sans);">2023</span>
+                            </div>
+                            <p class="project-desc">A data visualization tool for marketing teams to track campaign performance across multiple channels using D3.js and WebGL.</p>
+                            <ul class="project-tech">
+                                <li>React</li><li>D3.js</li><li>Express</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/DEVJUNEJA23/data-analytics-dashboard" target="_blank" aria-label="GitHub Link"><i class="ri-github-line"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blogs Section -->
+        <section id="blogs" class="section blogs">
+            <div class="container">
+                <h2 class="section-title fade-in-up">Latest Writing</h2>
+                <div class="blogs-list">
+                    <article class="blog-item fade-in-up">
+                        <h3 class="blog-title"><a href="blog-ai-automation.html">Case Study: Company Brain RAG Document Intelligence System</a></h3>
+                        <p class="blog-excerpt">A deep dive into how I built a highly scalable Retrieval-Augmented Generation (RAG) system using Pinecone and Gemini to transform static documents into a conversational AI assistant.</p>
+                    </article>
+                    <article class="blog-item fade-in-up">
+                        <h3 class="blog-title"><a href="blog-data-entry.html">Stop Doing Manual Data Entry: The Beginner's Guide to Business Automation</a></h3>
+                        <p class="blog-excerpt">An accessible, jargon-free introduction to web integration, CRM syncing, and banishing copy-paste tasks forever.</p>
+                    </article>
+                    <article class="blog-item fade-in-up">
+                        <h3 class="blog-title"><a href="blog-website-salesperson.html">Case Study: Autonomous AI Sales Agent</a></h3>
+                        <p class="blog-excerpt">How I engineered a full-stack, autonomous sales closer that handles product objections and captures qualified B2B leads 24/7.</p>
+                    </article>
+                    <article class="blog-item extra-blog fade-in-up">
+                        <h3 class="blog-title"><a href="blog-customer-support.html">Customer Support on Autopilot: Using AI to Delight Clients 24/7</a></h3>
+                        <p class="blog-excerpt">Improve your customer experience without hiring a massive support team using intelligent automation.</p>
+                    </article>
+                    <article class="blog-item extra-blog fade-in-up">
+                        <h3 class="blog-title"><a href="blog-outdated-website.html">The Hidden Costs of an Outdated Website</a></h3>
+                        <p class="blog-excerpt">How poor performance and legacy code could be costing you conversions, and how to fix it fast.</p>
+                    </article>
+                    <article class="blog-item extra-blog fade-in-up">
+                        <h3 class="blog-title"><a href="blog-scaling-without-hiring.html">Scaling Without Hiring: Supercharge Your Operations</a></h3>
+                        <p class="blog-excerpt">Using custom web applications and AI as a lever to multiply a small team's output.</p>
+                    </article>
+                </div>
+                <div class="text-center fade-in-up" style="margin-top: 3rem;">
+                    <button id="view-all-blogs-btn" class="btn btn-outline">View All Blogs</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule" class="section schedule">
+            <div class="container">
+                <div class="schedule-content fade-in-up">
+                    <h2 class="section-title text-center">Let's Work Together</h2>
+                    <p class="schedule-desc text-center">
+                        I'm currently looking for new opportunities. Whether you have a question, a project in mind, or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    
+                    <div class="schedule-wrapper">
+                        <!-- Mockup of a scheduling interface -->
+                        <div class="schedule-card">
+                            <div class="schedule-header">
+                                <div class="schedule-avatar">
+                                    <img src="dev-avatar.png" alt="Dev Profile Avatar">
+                                </div>
+                                <div class="schedule-info">
+                                    <h3>Dev Juneja</h3>
+                                    <p>30 Minute Meeting</p>
+                                    <p class="schedule-meta"><i class="ri-vidicon-line"></i> Web Conference</p>
+                                </div>
+                            </div>
+                            <div class="schedule-form-container">
+                                <h4>Select a Date & Time</h4>
+                                <div class="mock-calendar">
+                                    <!-- A decorative mockup calendar to look like Calendly/Cal.com -->
+                                    <div class="calendar-wrapper" style="user-select: none;">
+                                        <div class="calendar-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                                            <button id="calendar-prev-btn" style="background: none; border: none; cursor: pointer; color: var(--text-secondary); padding: 0.5rem;"><i class="ri-arrow-left-s-line"></i></button>
+                                            <span id="calendar-month-year" style="font-weight: 600; font-family: var(--font-sans); color: var(--text-primary);">Loading...</span>
+                                            <button id="calendar-next-btn" style="background: none; border: none; cursor: pointer; color: var(--text-primary); padding: 0.5rem;"><i class="ri-arrow-right-s-line"></i></button>
+                                        </div>
+                                        <div id="calendar-days-grid" class="calendar-days" style="grid-template-columns: repeat(7, 1fr);">
+                                            <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                                        </div>
+                                    </div>
+                                    <div class="time-slots">
+                                        <button class="time-slot">09:00 AM</button>
+                                        <button class="time-slot">11:30 AM</button>
+                                        <button class="time-slot">02:00 PM</button>
+                                        <button class="time-slot">04:30 PM</button>
+                                    </div>
+                                </div>
+                                <form id="contact-form" class="actual-form" style="display: none;">
+                                    <div class="form-group">
+                                        <label for="name">Name</label>
+                                        <input type="text" id="name" required placeholder="John Doe">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">Email</label>
+                                        <input type="email" id="email" required placeholder="john@example.com">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="message">Message</label>
+                                        <textarea id="message" rows="4" required placeholder="Tell me about your project..."></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                                </form>
+                                <div class="schedule-toggle-wrapper">
+                                     <button id="toggle-form-btn" class="btn btn-outline btn-sm">Or send a message instead</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-socials">
+                <a href="https://github.com/DEVJUNEJA23" target="_blank" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                <a href="#" aria-label="LinkedIn" style="cursor: default; opacity: 0.5;" onclick="event.preventDefault();"><i class="ri-linkedin-fill"></i></a>
+                <a href="#" aria-label="Twitter" style="cursor: default; opacity: 0.5;" onclick="event.preventDefault();"><i class="ri-twitter-x-line"></i></a>
+            </div>
+            <p class="footer-text">Designed & Built by Dev Juneja</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
